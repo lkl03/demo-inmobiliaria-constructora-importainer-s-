@@ -1,2 +1,7 @@
-# demo-inmobiliaria-constructora-importainer-s-
-Demo web para Inmobiliaria Constructora Importainer S.A — diseñada por eterlab.
+# Inmobiliaria Constructora Importainer S.A
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
